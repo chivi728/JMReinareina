@@ -1,5 +1,5 @@
 
-# Get number of nights
+# Get the number of nights
 hotel_nights = input("Enter your the number of nights you will stay with us: ")
 
 # Check the user has entered a value
@@ -33,7 +33,7 @@ while not flight_option.isdigit()  or int(flight_option) not in range (1, 4):
     flight_option = input("Enter your option 1, 2, or 3: ")
 person_option = flight_option
 
-# Function to calculate the flight price according the user flight option
+# Function to calculate the flight price according to the user's flight option
 def plane_cost(person_option):
     if person_option == '1':
        price = 100
@@ -43,13 +43,13 @@ def plane_cost(person_option):
         price = 300
     return price
 
-# Function to calculate the price of the accomodation taking the number og nights
-def hotel_cost(numbernights):
+# Function to calculate the price of the accommodation taking the number og nights
+def hotel_cost(number_nights):
     price_per_night = 45
     total_acommodation = price_per_night * number_nights
     return total_acommodation
 
-# Function to calculate the price of the price of the car rental taking number of days
+# Function to calculate the price of the price of car rental taking a number of days
 def car_rental_cost(car_rental_days):
     price_per_day = 15
     total_car_rental = price_per_day * car_rental_days
@@ -60,6 +60,6 @@ def total_cost (person_option, number_nights,car_rental_days):
     total_cost = plane_cost(person_option) + hotel_cost(number_nights) +car_rental_cost(car_rental_days)
     return total_cost
 
-# Printing the total cost calling the tota_cost function
+# Printing the total cost by calling the tota_cost function
 print(f"The total price of your flight is £{plane_cost(person_option)},  the accommodation  cost is £{hotel_cost(number_nights)}, the price for you car is £{car_rental_cost(car_rental_days)}, "
       f"and the total is  £{total_cost(person_option,number_nights,car_rental_days)}, thanks")
